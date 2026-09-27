@@ -1,5 +1,9 @@
 # Jogo da Velha
 
+<!-- repos-pai:inicio -->
+> **Repositório pai:** [`Projetos_Em_Inatividade__Arquivos_Inativos_Por_Ano__2024`](https://github.com/igorcodigo/Projetos_Em_Inatividade__Arquivos_Inativos_Por_Ano__2024) — pasta `Projetos_Em_Inatividade/Arquivos_Inativos_Por_Ano/2024`
+<!-- repos-pai:fim -->
+
 ## Descrição
 
 Jogo da Velha é uma aplicação web que permite aos jogadores personalizarem os símbolos 'X' e 'O' com imagens de sua escolha. O jogo inclui uma funcionalidade para exibir miniaturas das imagens escolhidas ao lado dos labels de seleção, com design esteticamente agradável.
