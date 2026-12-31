@@ -1,13 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat&display=swap");
+
 body {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
     background-color: #f0f0f0;
     font-family: "Montserrat", sans-serif;
 }
 
-
+#root {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
 
 .file-input-container {
     display: flex;
@@ -32,12 +35,6 @@ body {
     display: none;
 }
 
-.file-input-text {
-    margin-left: 10px;
-    font-size: 14px;
-    color: #333;
-}
-
 .file-input-icon {
     font-size: 24px;
     margin-right: 10px;
@@ -51,10 +48,6 @@ body {
     margin-left: 10px;
     object-fit: cover;
     border: 2px solid #ff7eb9;
-}
-
-.hidden {
-    display: none;
 }
 
 h1 {
@@ -116,7 +109,7 @@ td img {
 }
 
 @media only screen and (min-device-width: 500px) and (max-device-width: 3000px) {
-    body {
+    #root {
         height: 100vh;
     }
 }
